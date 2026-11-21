@@ -173,6 +173,22 @@
   h1.brand{margin-bottom:clamp(28px,3.4vw,52px)}
   .date-pill{margin-bottom:clamp(20px,2vw,28px)}
   .kern-r{margin-left:-0.07em}
+  /* --- Akko --- */
+  .akko-kicker{margin:0 0 22px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+  .akko{background:var(--mist);padding:clamp(72px,9vw,120px) clamp(24px,6vw,96px);text-align:center}
+  .akko-head{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:36px}
+  .akko-logo{width:84px;height:auto}
+  .akko-x{color:var(--berry);font-size:24px;font-weight:300}
+  .akko-gop{font-weight:650;font-size:30px;line-height:.9;color:var(--burgundy);text-align:left;letter-spacing:-.03em;font-variation-settings:'SOFT' 100,'WONK' 1,'opsz' 144}
+  .akko h2{margin:0 auto 12px;max-width:16em;color:var(--burgundy);font-weight:400;font-style:italic;font-size:clamp(28px,3.2vw,42px);line-height:1.15}
+  .akko-intro{margin:0 auto 48px;max-width:36em}
+  .akko-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);max-width:980px;margin:0 auto}
+  .akko-cards img{display:block;width:100%;box-shadow:0 1px 2px rgba(110,31,51,.12),0 22px 40px -26px rgba(110,31,51,.5)}
+  .akko-where{margin:48px auto 0;max-width:32em;line-height:1.7}
+  .akko-where strong{font-weight:500;color:var(--burgundy)}
+  .akko-where a{color:var(--soft)}
+  @media (max-width:640px){.akko{padding-left:0;padding-right:0}.akko h2,.akko-intro,.akko-where{padding:0 24px}.akko-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:0 24px 30px;scrollbar-width:none}.akko-cards::-webkit-scrollbar{display:none}.akko-cards img{flex:0 0 68%;width:68%;min-width:0;scroll-snap-align:center}.akko-where{margin-top:18px}}
+  .akko{background:var(--blush)}.akko-kicker{color:var(--burgundy)}.akko-intro,.akko-where{color:var(--ink)}.akko-where a{color:var(--burgundy)}
 </style>
 </head>
 <body>
@@ -272,6 +288,23 @@
       </div>
       <p class="small">Form not showing? <a href="https://tally.so/r/RWMaXp" target="_blank" rel="noopener">Open it here</a>.</p>
     </div>
+  </section>
+
+  <section class="akko" id="akko">
+    <p class="akko-kicker">A special collab</p>
+    <div class="akko-head">
+      <img src="images/akko-logo.png" alt="Akko Café" class="akko-logo">
+      <span class="akko-x">×</span>
+      <span class="akko-gop serif">good<span class="dot">.</span><br>on paper<span class="dot kern-r">.</span></span>
+    </div>
+    <h2 class="serif">Because honestly, who doesn't love cats and onigiris<span class="dot">?</span></h2>
+    <p class="akko-intro">Three Christmas cards, painted in watercolour for Akko's cosy universe.</p>
+    <div class="akko-cards">
+      <img src="images/card-akko-maneki.jpg" alt="Watercolour card: a golden lucky cat in a Santa hat holding an onigiri" loading="lazy">
+      <img src="images/card-akko-snonigiri.jpg" alt="Watercolour card: onigiris dressed for winter, with 'Let it snonigiri!'" loading="lazy">
+      <img src="images/card-akko-matcha.jpg" alt="Watercolour card: a matcha latte with a little Santa" loading="lazy">
+    </div>
+    <p class="akko-where"><strong>Sold exclusively at Akko.</strong> In a pack of three.<br><a href="https://maps.google.com/?q=Rue+du+Bailli+15,+1000+Brussels" target="_blank" rel="noopener" data-goatcounter-click="out-akko-map">Rue du Bailli 15, 1000 Brussels</a></p>
   </section>
 
   <section class="idea">
